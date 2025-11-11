@@ -2,6 +2,8 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+.idea
+COMP3005-Assignment3.iml
 
 ### Eclipse ###
 .apt_generated
