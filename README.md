@@ -1,7 +1,7 @@
 # Student Database Management System
 
-**Course:** COMP 3005 A - Database Management Systems\  
-**Assignment:** Assignment 3 - Database Interaction with PostgreSQL and Application Programming\  
+**Course:** COMP 3005 A - Database Management Systems  
+**Assignment:** Assignment 3 - Database Interaction with PostgreSQL and Application Programming   
 **Author:** Ozan Kaya \
 **Student ID:** 101322055
 
