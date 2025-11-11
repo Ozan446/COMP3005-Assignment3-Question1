@@ -1,8 +1,8 @@
 # Student Database Management System
 
-**Course:** COMP 3005 A - Database Management Systems  
-**Assignment:** Assignment 3 - Database Interaction with PostgreSQL and Application Programming  
-**Author:** Ozan Kaya 
+**Course:** COMP 3005 A - Database Management Systems\  
+**Assignment:** Assignment 3 - Database Interaction with PostgreSQL and Application Programming\  
+**Author:** Ozan Kaya \
 **Student ID:** 101322055
 
 ## Project Overview
@@ -43,7 +43,7 @@ Before running this application, ensure you have the following installed:
 ## Project Structure
 
 ```
-COMP3005_Assignment3/
+COMP3005-Assignment3-Question1/
 │
 ├── database_scripts/
 │   └── database_setup.sql          # SQL script to create and populate the database
@@ -272,12 +272,12 @@ Enter your choice (1-5):
 ## Contact
 
 For questions or issues regarding this submission, please contact:
-- **Name:** Ozan kaya
+- **Name:** Ozan Kaya
 - **Email:** OzanKaya@cmail.carleton.ca
 - **Student ID:** 101322055
 
 ---
 
-**Date Submitted:** [Insert Date]  
-**Course:** COMP3005 - Database Management Systems  
+**Date Submitted:** 2025-11-10
+**Course:** COMP 3005 A - Database Management Systems  
 **Instructor:** Abdelghny Orogat - Carleton University
